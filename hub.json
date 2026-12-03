@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T11:09:04.453Z",
+  "generatedAt": "2026-12-03T13:43:30.311Z",
   "counts": {
     "agents": 8,
     "active": 0,
@@ -17,7 +17,7 @@
     "wakeKnown": 6,
     "roles": 6,
     "vacantRoles": 4,
-    "generatedAt": "2026-12-02T11:09:04.453Z"
+    "generatedAt": "2026-12-03T13:43:30.311Z"
   },
   "roles": [
     {
